@@ -62,24 +62,121 @@ k2.metric("Total revenue", f"${view['revenue'].sum() / 1e9:,.2f}B")
 k3.metric("Average ROI", f"{view['roi'].mean():.2f}")
 k4.metric("Loss-making movies", f"{view['loss_making'].mean():.1%}")
 
-# ---- charts ----
-st.subheader("Total revenue by release year (USD millions)")
-yearly = view.groupby("year")["revenue"].sum() / 1e6
-yearly.index = yearly.index.astype(str)
-st.line_chart(yearly, x_label="Release year", y_label="Revenue (USD M)")
+MIN_GROUP = 20  # groups smaller than this are too noisy to compare
+RATING_LABELS = ["below 5", "5-5.9", "6-6.9", "7-7.9", "8 and above"]
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
-left, right = st.columns(2)
-with left:
-    st.subheader("Average ROI by genre")
-    by_genre = view.explode("genre_list")
+
+def summarise(data, by):
+    g = data.groupby(by, observed=True)
+    return pd.DataFrame({"movies": g.size(), "avg_revenue_m": g["revenue"].mean() / 1e6, "avg_roi": g["roi"].mean(),
+                         "median_roi": g["roi"].median(), "loss_pct": g["loss_making"].mean() * 100})
+
+
+def bar(series, order, x_label, y_label):
+    series = series.copy()
+    series.index = pd.CategoricalIndex(series.index.astype(str), categories=order, ordered=True)
+    st.bar_chart(series.sort_index(), x_label=x_label, y_label=y_label)
+
+
+def compare(table, noun):
+    """Best, weakest and riskiest group, using only groups with enough movies."""
+    t = table[table["movies"] >= MIN_GROUP]
+    if len(t) < 2:
+        st.info(f"Too few movies per {noun} to compare. Widen the filters.")
+        return
+    best, worst, risky = t["avg_roi"].idxmax(), t["avg_roi"].idxmin(), t["loss_pct"].idxmax()
+    st.markdown(
+        f"- **Best {noun}:** {best}, average ROI {t.loc[best, 'avg_roi']:.2f} (median {t.loc[best, 'median_roi']:.2f}, "
+        f"{t.loc[best, 'movies']:,} movies)\n"
+        f"- **Weakest {noun}:** {worst}, average ROI {t.loc[worst, 'avg_roi']:.2f}\n"
+        f"- **Riskiest {noun}:** {risky}, {t.loc[risky, 'loss_pct']:.1f}% of its movies lose money")
+
+
+def show(table):
+    st.dataframe(table.round(2), width="stretch")
+
+
+overview, ratings, genre_tab, timing, budget, studio_tab = st.tabs(
+    ["Overview", "Ratings", "Genres", "Release timing", "Budget", "Studios"])
+
+with overview:
+    top10 = view["revenue"].nlargest(max(1, len(view) // 10)).sum() / view["revenue"].sum() * 100
+    st.markdown(
+        f"- The typical (median) movie returns an ROI of **{view['roi'].median():.2f}**, while the average is "
+        f"**{view['roi'].mean():.2f}**. A higher average means a few big hits pull it up.\n"
+        f"- The top 10% of movies by revenue earn **{top10:.1f}%** of all revenue.\n"
+        f"- Median budget is **${view['budget'].median() / 1e6:,.1f}M** and median revenue "
+        f"**${view['revenue'].median() / 1e6:,.1f}M**.")
+    yearly = view.groupby("year")["revenue"].sum() / 1e6
+    yearly.index = yearly.index.astype(str)
+    st.subheader("Total revenue by release year (USD millions)")
+    st.line_chart(yearly, x_label="Release year", y_label="Revenue (USD M)")
+    st.subheader("Top 10 movies by revenue")
+    st.dataframe(view.nlargest(10, "revenue")[["title", "year", "genre", "budget", "revenue", "roi", "audience_rating"]],
+                 hide_index=True, width="stretch")
+    st.download_button("Download filtered movies (CSV)", view.drop(columns="genre_list").to_csv(index=False),
+                       "filtered_movies.csv", "text/csv")
+
+with ratings:
+    banded = view.assign(band=pd.cut(view["audience_rating"], [0, 5, 6, 7, 8, 10.01], labels=RATING_LABELS, right=False))
+    table = summarise(banded, "band")
+    if len(view) >= MIN_GROUP and view["audience_rating"].nunique() > 1:
+        pearson = view["audience_rating"].corr(view["roi"])
+        spearman = view["audience_rating"].rank().corr(view["roi"].rank())
+        size = "little or no" if abs(pearson) < 0.1 else "a weak" if abs(pearson) < 0.3 else \
+               "a moderate" if abs(pearson) < 0.5 else "a strong"
+        st.markdown(f"There is **{size}** linear link between rating and ROI here (Pearson {pearson:.2f}, "
+                    f"Spearman {spearman:.2f}). This is a correlation, not proof that ratings cause returns.")
+    compare(table, "rating band")
+    bar(table["avg_roi"], RATING_LABELS, "Audience rating", "Average ROI")
+    show(table)
+    st.subheader("Rating against ROI (ROI capped at 8)")
+    st.scatter_chart(view.assign(roi_capped=view["roi"].clip(upper=8)), x="audience_rating", y="roi_capped",
+                     x_label="Audience rating", y_label="ROI")
+
+with genre_tab:
+    exploded = view.explode("genre_list")
     if genres:
-        by_genre = by_genre[by_genre["genre_list"].isin(genres)]
-    st.bar_chart(by_genre.groupby("genre_list")["roi"].mean(), x_label="Genre", y_label="Average ROI")
-with right:
+        exploded = exploded[exploded["genre_list"].isin(genres)]
+    table = summarise(exploded, "genre_list").sort_values("avg_roi", ascending=False)
+    compare(table, "genre")
+    st.subheader("Average ROI by genre")
+    st.bar_chart(table["avg_roi"], x_label="Genre", y_label="Average ROI")
+    st.subheader("Loss-making movies by genre (%)")
+    st.bar_chart(table["loss_pct"], x_label="Genre", y_label="Loss-making (%)")
+    show(table)
+    st.caption("A movie with several genres is counted once in each.")
+
+with timing:
+    table = summarise(view, view["release_date"].dt.month.map(lambda m: MONTHS[m - 1]))
+    table = table.reindex([m for m in MONTHS if m in table.index])
+    compare(table, "release month")
+    bar(table["avg_roi"], MONTHS, "Release month", "Average ROI")
+    show(table)
+    season = view["release_date"].dt.month.map(
+        lambda m: "Summer (May-Jul)" if m in (5, 6, 7) else "Holiday (Nov-Dec)" if m in (11, 12) else "Other")
+    st.subheader("By season")
+    show(summarise(view, season))
+
+with budget:
+    table = summarise(view, "budget_band")
+    compare(table, "budget band")
+    st.subheader("Average ROI by budget band")
+    bar(table["avg_roi"], BUDGET_LABELS, "Budget (USD)", "Average ROI")
     st.subheader("Loss-making movies by budget band (%)")
-    loss = view.groupby("budget_band", observed=False)["loss_making"].mean() * 100
-    loss.index = pd.CategoricalIndex(loss.index, categories=BUDGET_LABELS, ordered=True)
-    st.bar_chart(loss, x_label="Budget (USD)", y_label="Loss-making (%)")
+    bar(table["loss_pct"], BUDGET_LABELS, "Budget (USD)", "Loss-making (%)")
+    show(table)
+    st.subheader("Budget against revenue (log10 scale)")
+    st.scatter_chart(pd.DataFrame({"budget": np.log10(view["budget"]), "revenue": np.log10(view["revenue"])}),
+                     x="budget", y="revenue", x_label="log10 budget", y_label="log10 revenue")
+
+with studio_tab:
+    table = summarise(view, "studio_type")
+    compare(table, "studio type")
+    st.bar_chart(table["avg_roi"], x_label="Studio type", y_label="Average ROI")
+    show(table)
 
 st.caption("Data source: synthetic movie dataset (generate_movie_data.py, seed 42), cleaned files "
-           "data/clean/movies.csv and studios.csv. ROI = (revenue - budget) / budget.")
+           "data/clean/movies.csv and studios.csv. ROI = (revenue - budget) / budget. "
+           f"Comparisons skip groups with fewer than {MIN_GROUP} movies.")
