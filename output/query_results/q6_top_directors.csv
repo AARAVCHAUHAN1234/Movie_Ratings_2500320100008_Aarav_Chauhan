@@ -1,0 +1,16 @@
+director_name,country,movies,avg_revenue,avg_roi,avg_rating,pct_profitable,consistency_label
+Omar Navarro,Australia,10,322033000.0,3.89,6.94,100.0,Consistent hit-maker
+Priya Morgan,Germany,12,135889167.0,3.07,6.89,100.0,Consistent hit-maker
+Liam Kim,Canada,23,238430435.0,2.88,7.18,95.7,Consistent hit-maker
+Sofia Khan,United States,16,290018125.0,2.76,6.78,100.0,Consistent hit-maker
+Priya Nair,United Kingdom,11,209116364.0,2.65,6.64,90.9,Consistent hit-maker
+Nora Nair,Germany,8,162400000.0,2.6,6.66,100.0,Consistent hit-maker
+Victor Joshi,United States,8,237315000.0,2.56,6.69,100.0,Consistent hit-maker
+Tara Okafor,Japan,9,174406667.0,2.54,6.84,100.0,Consistent hit-maker
+Ravi Patel,United States,12,209484167.0,2.48,6.51,100.0,Consistent hit-maker
+Aarav Singh,Spain,8,195493750.0,2.38,6.65,100.0,Consistent hit-maker
+Clara Weber,Spain,18,209502222.0,2.36,7.09,88.9,Consistent hit-maker
+Hana Yamada,United States,8,156976250.0,2.33,6.22,100.0,"Profitable, average ratings"
+Kabir Khan,India,17,229390000.0,2.31,6.62,100.0,Consistent hit-maker
+Noah Ahmed,Spain,8,219135000.0,2.27,6.01,87.5,"Profitable, average ratings"
+Marco Kim,United Kingdom,18,173868333.0,2.27,6.12,100.0,"Profitable, average ratings"

@@ -1,0 +1,15 @@
+genre_name,movies,avg_roi,avg_rating,pct_loss_making,risk_label,roi_rank
+Horror,524,2.07,6.12,5.5,Lower risk,1
+Animation,294,1.68,6.33,7.5,Lower risk,2
+Family,255,1.67,6.26,9.8,Average risk,3
+Action,836,1.63,6.2,10.0,Average risk,4
+Fantasy,226,1.63,6.31,6.6,Lower risk,4
+Adventure,430,1.58,6.17,10.7,Average risk,6
+Sci-Fi,431,1.53,6.14,12.5,Average risk,7
+Mystery,226,1.51,6.37,13.3,Higher risk,8
+Crime,356,1.49,6.26,9.3,Average risk,9
+Comedy,1097,1.43,6.19,11.4,Average risk,10
+Romance,539,1.43,6.24,10.4,Average risk,10
+Thriller,670,1.41,6.25,11.0,Average risk,12
+Drama,1196,1.29,6.39,14.4,Higher risk,13
+Documentary,63,1.28,6.37,14.3,Higher risk,14

@@ -1,0 +1,7 @@
+budget_band,movies,avg_budget,avg_revenue,avg_roi,pct_loss_making,roi_change_vs_prev_band,roi_gap_to_best_band,trend
+1: under 10M,484,6459050.0,15343533.0,1.42,12.2,,-0.23,First band
+2: 10M to 25M,1057,17477304.0,44462763.0,1.56,10.4,0.14,-0.09,Returns rising
+3: 25M to 50M,1111,35875995.0,87018632.0,1.41,12.2,-0.15,-0.24,Returns falling
+4: 50M to 100M,792,69875341.0,183819394.0,1.65,9.7,0.24,0.0,Returns rising
+5: 100M to 200M,337,136268843.0,342532552.0,1.56,9.5,-0.09,-0.09,Returns falling
+6: 200M and above,83,262122530.0,641289518.0,1.44,13.3,-0.12,-0.21,Returns falling

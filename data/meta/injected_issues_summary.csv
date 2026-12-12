@@ -1,0 +1,52 @@
+table,column,issue,rows_affected
+movies,budget,zero budget,50
+movies,budget,negative budget,15
+movies,revenue,zero revenue,100
+movies,revenue,negative revenue,15
+movies,audience_rating,"rating on wrong scale (>10, i.e. x10)",25
+movies,audience_rating,negative rating (-1 sentinel),10
+movies,release_date,future release date (2031-2099),15
+movies,release_date,impossible calendar date,15
+movies,runtime_min,"implausible runtime (0, 650 or 999)",20
+movies,vote_count,negative vote count,10
+movies,director_id,orphan foreign key (no such director),40
+movies,budget,"placeholder text (N/A, unknown, -)",50
+movies,budget,"currency string, e.g. $12,500,000",150
+movies,budget,"shorthand millions, e.g. 12.5M",50
+movies,revenue,"placeholder text (-, TBD)",25
+movies,revenue,"currency string, e.g. $98,000,000",150
+movies,release_date,date format DD/MM/YYYY,400
+movies,release_date,"date format 'Mar 05, 2019'",200
+movies,genre,Sci-Fi spelled 'Science Fiction' or 'SciFi',200
+movies,genre,"different separator (comma, slash, semicolon)",250
+movies,genre,inconsistent casing (lower/UPPER),300
+movies,genre,leading/trailing spaces,150
+movies,language,"language codes / casing / spaces (en, ENGLISH, 'english ')",350
+movies,title,leading/trailing spaces,100
+movies,title,ALL CAPS or all lowercase,100
+movies,budget,missing value,400
+movies,revenue,missing value,250
+movies,audience_rating,missing value,150
+movies,genre,missing value,100
+movies,release_date,missing value,50
+movies,runtime_min,missing value,150
+movies,vote_count,missing value,100
+movies,language,missing value,100
+movies,studio_id,missing value,75
+movies,critic_rating,"missing value (optional field, high rate)",1250
+movies,(whole row),exact duplicate rows,150
+movies,title/movie_id,"near-duplicate movies (same movie, new id, altered title)",50
+directors,debut_year,implausible debut year (1850 or 2040),6
+directors,director_name,extra spaces / UPPER CASE,18
+directors,country,inconsistent country spelling,60
+directors,country,missing value,18
+directors,(whole row),exact duplicate rows,6
+studios,studio_name,extra spaces / UPPER CASE,4
+studios,country,inconsistent country spelling,4
+studios,founded_year,missing value,2
+actors,birth_year,implausible birth year (1800 or 2030),8
+actors,actor_name,extra spaces / UPPER CASE,45
+actors,birth_year,missing value,60
+movie_cast,billing_order,invalid billing order (0 or 9),75
+movie_cast,actor_id,orphan foreign key (no such actor),75
+movie_cast,(whole row),exact duplicate rows,150

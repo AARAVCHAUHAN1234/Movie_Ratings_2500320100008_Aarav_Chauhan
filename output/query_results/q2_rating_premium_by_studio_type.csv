@@ -1,0 +1,7 @@
+studio_type,rating_group,movies,avg_revenue,avg_roi
+Indie,High rating (7 and above),128,43723125.0,1.97
+Indie,Lower rating (under 7),470,37640511.0,1.14
+Major,High rating (7 and above),408,216908039.0,2.25
+Major,Lower rating (under 7),1486,154053371.0,1.48
+Mid,High rating (7 and above),312,122131314.0,2.17
+Mid,Lower rating (under 7),995,80781387.0,1.18

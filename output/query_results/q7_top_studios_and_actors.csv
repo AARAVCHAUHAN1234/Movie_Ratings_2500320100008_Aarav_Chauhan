@@ -1,0 +1,21 @@
+entity_type,rank_in_type,entity_name,movies,avg_revenue,avg_roi,avg_rating,pct_profitable,consistency_label
+actor,1,Arjun Haddad,18,282580556.0,2.89,6.53,94.4,Consistently profitable
+actor,2,Sana Khan,12,328464167.0,2.75,6.57,100.0,Consistently profitable
+actor,3,Ines Bose,12,126262500.0,2.73,6.28,100.0,Consistently profitable
+actor,4,Eva Bose,12,139827500.0,2.69,6.42,83.3,Usually profitable
+actor,5,Chloe Walker,22,256122727.0,2.63,6.49,100.0,Consistently profitable
+actor,6,Maya Navarro,15,308009333.0,2.63,6.44,100.0,Consistently profitable
+actor,7,Liam Ortiz,14,227117143.0,2.59,6.11,100.0,Consistently profitable
+actor,8,Tariq Joshi,17,199802353.0,2.59,6.72,100.0,Consistently profitable
+actor,9,Adam Chen,13,167002308.0,2.56,6.52,100.0,Consistently profitable
+actor,10,Maya Singh,15,144319333.0,2.54,6.32,100.0,Consistently profitable
+studio,1,Redwood Pictures,314,180112834.0,1.79,6.23,91.7,Consistently profitable
+studio,2,Silverline Entertainment,331,163026435.0,1.69,6.27,90.0,Consistently profitable
+studio,3,Golden Ridge Pictures,313,186675942.0,1.63,6.22,90.1,Consistently profitable
+studio,4,Starfall Films,34,52715000.0,1.62,6.24,97.1,Consistently profitable
+studio,5,Apex Studios,334,153449072.0,1.61,6.17,91.3,Consistently profitable
+studio,6,Blue Harbor Entertainment,96,101930625.0,1.6,6.21,91.7,Consistently profitable
+studio,7,Meridian Studios,92,101288804.0,1.6,6.16,90.2,Consistently profitable
+studio,8,Apex Pictures,286,160393776.0,1.59,6.27,91.3,Consistently profitable
+studio,9,Blue Harbor Pictures,316,162501361.0,1.57,6.21,90.5,Consistently profitable
+studio,10,Granite Peak Pictures,36,46236667.0,1.56,6.12,91.7,Consistently profitable

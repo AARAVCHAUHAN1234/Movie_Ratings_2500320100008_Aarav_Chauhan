@@ -1,0 +1,71 @@
+issue,rule_applied,rows_affected
+directors: exact duplicate rows,Removed repeat copies of fully identical rows (kept the first); removed rows saved to removed_rows/.,6
+directors.director_id: missing or non-numeric ID,Removed (a row with no usable ID cannot be linked to other tables); saved to removed_rows/.,0
+directors.director_id: same ID on different rows,"Kept the first row for each ID, removed the rest; saved to removed_rows/.",0
+directors.director_name: leading/trailing spaces,Trimmed spaces from both ends of the text.,7
+directors.director_name: ALL CAPS text,Converted to Title Case.,11
+directors.country: leading/trailing spaces,Trimmed spaces from both ends of the text.,17
+"directors.country: inconsistent spelling/casing (USA, U.S., us, UK ...)",Mapped to one standard country name.,43
+directors.debut_year: implausible debut year,Set to NULL (valid range is 1985-2025); row kept.,6
+studios: exact duplicate rows,Removed repeat copies of fully identical rows (kept the first); removed rows saved to removed_rows/.,0
+studios.studio_id: missing or non-numeric ID,Removed (a row with no usable ID cannot be linked to other tables); saved to removed_rows/.,0
+studios.studio_id: same ID on different rows,"Kept the first row for each ID, removed the rest; saved to removed_rows/.",0
+studios.studio_name: leading/trailing spaces,Trimmed spaces from both ends of the text.,4
+studios.studio_name: ALL CAPS text,Converted to Title Case.,0
+studios.studio_type: leading/trailing spaces,Trimmed spaces from both ends of the text.,0
+studios.country: leading/trailing spaces,Trimmed spaces from both ends of the text.,0
+"studios.country: inconsistent spelling/casing (USA, U.S., us, UK ...)",Mapped to one standard country name.,4
+studios.founded_year: implausible founding year,Set to NULL (valid range is 1900-2025); row kept.,0
+actors: exact duplicate rows,Removed repeat copies of fully identical rows (kept the first); removed rows saved to removed_rows/.,0
+actors.actor_id: missing or non-numeric ID,Removed (a row with no usable ID cannot be linked to other tables); saved to removed_rows/.,0
+actors.actor_id: same ID on different rows,"Kept the first row for each ID, removed the rest; saved to removed_rows/.",0
+actors.actor_name: leading/trailing spaces,Trimmed spaces from both ends of the text.,24
+actors.actor_name: ALL CAPS text,Converted to Title Case.,21
+actors.birth_year: implausible birth year,Set to NULL (valid range is 1900-2010); row kept.,8
+movies: exact duplicate rows,Removed repeat copies of fully identical rows (kept the first); removed rows saved to removed_rows/.,150
+movies.movie_id: missing or non-numeric ID,Removed (a row with no usable ID cannot be linked to other tables); saved to removed_rows/.,0
+movies.movie_id: same ID on different rows,"Kept the first row for each ID, removed the rest; saved to removed_rows/.",0
+movies.title: leading/trailing spaces,Trimmed spaces from both ends of the text.,126
+movies.title: ALL CAPS or all lowercase,Converted to Title Case.,125
+movies.release_date: format DD/MM/YYYY,Converted to YYYY-MM-DD (day-first assumed).,403
+"movies.release_date: format like 'Mar 05, 2019'",Converted to YYYY-MM-DD.,202
+"movies.release_date: impossible calendar date (e.g. 30 Feb, month 13)",Set to NULL; row kept.,15
+movies.release_date: date in the future,Set to NULL (a release cannot be after today); row kept.,15
+movies: same movie under a different ID (near-duplicate),"Same title (ignoring case/spaces) in the same release year = one movie; kept the lowest ID, saved the rest to removed_rows/.",50
+movies.genre: leading/trailing spaces,Trimmed spaces from both ends of the text.,150
+"movies.genre: separator other than '|' (comma, slash, semicolon)",Replaced with '|'.,250
+movies.genre: 'Science Fiction' / 'SciFi' spelling,Standardised to 'Sci-Fi'.,200
+movies.genre: inconsistent casing (lower/UPPER),Standardised to the official genre spelling (e.g. 'Action').,300
+movies.language: leading/trailing spaces,Trimmed spaces from both ends of the text.,110
+"movies.language: ISO code instead of name (en, hi ...)",Replaced with the full language name.,111
+"movies.language: inconsistent casing (ENGLISH, english)",Standardised to Title Case full name.,239
+"movies.budget: placeholder text (N/A, unknown, -, TBD)",Set to NULL; row kept.,50
+"movies.budget: currency string like $12,500,000",Stripped $ and commas and stored as a whole number.,150
+movies.budget: shorthand like 12.5M,"Converted to full amount (x 1,000,000); precision is limited to the shorthand.",50
+movies.budget: zero value,"Set to NULL (a zero amount is treated as unknown, not a real value); row kept.",50
+movies.budget: negative value,Set to NULL (cannot tell whether it is a sign error); row kept.,15
+"movies.revenue: placeholder text (N/A, unknown, -, TBD)",Set to NULL; row kept.,25
+"movies.revenue: currency string like $12,500,000",Stripped $ and commas and stored as a whole number.,150
+movies.revenue: shorthand like 12.5M,"Converted to full amount (x 1,000,000); precision is limited to the shorthand.",0
+movies.revenue: zero value,"Set to NULL (a zero amount is treated as unknown, not a real value); row kept.",100
+movies.revenue: negative value,Set to NULL (cannot tell whether it is a sign error); row kept.,15
+movies.audience_rating: value above 10 (looks like a 0-100 score),Divided by 10 when the value is between 10 and 100; row kept.,25
+movies.audience_rating: negative value or above 100,Set to NULL; row kept.,10
+movies.critic_rating: critic rating outside 0-100,Set to NULL (valid range is 0-100); row kept.,0
+movies.vote_count: negative vote count,Set to NULL (valid range is 0-1000000000); row kept.,10
+movies.runtime_min: implausible runtime,Set to NULL (valid range is 60-240); row kept.,20
+movies.director_id: no matching row in directors (orphan foreign key),Set to NULL so the movie's other data is kept; row kept.,40
+movies.studio_id: no matching row in studios (orphan foreign key),Set to NULL so the movie's other data is kept; row kept.,0
+movies.budget: NULL values remaining after cleaning,Kept as NULL (no imputation); the row stays in the file.,515
+movies.revenue: NULL values remaining after cleaning,Kept as NULL (no imputation); the row stays in the file.,390
+movies.audience_rating: NULL values remaining after cleaning,Kept as NULL (no imputation); the row stays in the file.,160
+movies.genre: NULL values remaining after cleaning,Kept as NULL (no imputation); the row stays in the file.,100
+movies.release_date: NULL values remaining after cleaning,Kept as NULL (no imputation); the row stays in the file.,80
+movies: rows missing at least one key field,Kept; flagged analysis_ready = False so they can be excluded from analysis explicitly.,1136
+movie_cast: exact duplicate rows,Removed repeat copies of fully identical rows (kept the first); removed rows saved to removed_rows/.,150
+movie_cast.movie_id: missing or non-numeric,Removed (the link cannot be used); saved to removed_rows/.,0
+movie_cast.actor_id: missing or non-numeric,Removed (the link cannot be used); saved to removed_rows/.,0
+movie_cast.billing_order: invalid billing order,Set to NULL (valid range is 1-3); row kept.,75
+movie_cast: same actor listed twice for one movie,Kept the first row for each movie/actor pair; saved the rest to removed_rows/.,0
+movie_cast.movie_id: no matching row in movies,Removed (cast entry for a movie that does not exist); saved to removed_rows/.,0
+movie_cast.actor_id: no matching row in actors,Removed (cast entry for an actor that does not exist); saved to removed_rows/.,75

@@ -1,0 +1,69 @@
+{
+  "scope": {
+    "cleaned_movies": 5000,
+    "analysis_ready_movies": 3864,
+    "analysis_ready_pct": 77.3
+  },
+  "financial": {
+    "total_budget_usd": 184477960000,
+    "total_revenue_usd": 465346570000,
+    "total_profit_usd": 280868610000,
+    "portfolio_roi": 1.523,
+    "average_roi_per_movie": 1.514,
+    "median_roi_per_movie": 1.063,
+    "average_budget_usd": 47742743,
+    "average_revenue_usd": 120431307
+  },
+  "performance": {
+    "pct_profitable_movies": 89.0,
+    "pct_loss_making_movies": 11.0,
+    "average_audience_rating": 6.24,
+    "average_critic_rating": 62.4
+  },
+  "rating_vs_return": {
+    "rating_vs_roi_pearson": 0.2715,
+    "rating_vs_roi_spearman": 0.2837,
+    "rating_vs_revenue_pearson": 0.1356,
+    "rating_vs_roi_pearson_p_value": 2.835225202113416e-66,
+    "rating_vs_roi_spearman_p_value": 2.027844525028093e-72
+  },
+  "highlights": {
+    "best_genre_by_avg_roi": {
+      "name": "Horror",
+      "movies": 524,
+      "avg_roi": 2.07,
+      "pct_loss_making": 5.5
+    },
+    "riskiest_genre_by_loss_rate": {
+      "name": "Drama",
+      "movies": 1196,
+      "avg_roi": 1.29,
+      "pct_loss_making": 14.4
+    },
+    "best_release_month_by_avg_roi": {
+      "name": "July",
+      "movies": 409,
+      "avg_roi": 1.91,
+      "pct_loss_making": 11.5
+    },
+    "best_studio_country_by_avg_roi": {
+      "name": "Japan",
+      "movies": 464,
+      "avg_roi": 1.7,
+      "pct_loss_making": 9.1
+    },
+    "budget_band_with_highest_loss_rate": {
+      "name": "200M and above",
+      "movies": 83,
+      "avg_roi": 1.44,
+      "pct_loss_making": 13.3
+    }
+  },
+  "data_completeness_missing_pct": {
+    "budget": 10.3,
+    "revenue": 7.8,
+    "audience_rating": 3.2,
+    "genre": 2.0,
+    "release_date": 1.6
+  }
+}

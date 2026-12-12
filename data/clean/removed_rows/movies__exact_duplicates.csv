@@ -1,0 +1,151 @@
+movie_id,title,release_date,genre,budget,revenue,audience_rating,critic_rating,vote_count,runtime_min,language,director_id,studio_id
+404,Hidden Verdict,2017-12-04,Action|Adventure|Drama,,569570000,6.6,69,12124,106,Mandarin,573,3
+3121,The Pale Fortune,2007-11-20,Action|Thriller|Drama,10890000,9020000,7.1,66,7175,113,Hindi,156,27
+1837,Archive of Shadow,2024-01-23,Drama|Sci-Fi,18150000,25350000,6.1,63,26156,,English,229,31
+360, Meadow of Verdict ,2006-10-04,Thriller|Drama|Crime,86770000,187910000,6.5,76,1600,110,English,476,7
+2498,Garden of Storm,2023-11-18,Romance|Thriller,42390000,20320000,5.9,55,7460,113,English,212,2
+1851,Distant Promise,2018-10-17,Thriller,49570000,114630000,3.9,26,5650,144,English,143,16
+307,Frozen Storm,,Drama|Sci-Fi,27990000,"$23,380,000",5.8,,574,111,english ,156,10
+74,Lost Frontier,15/12/2019,Fantasy|Thriller|Drama,,734060000,6.0,57,8945,106,English,504,3
+3726,Shadow of Runner,2006-12-22,Horror,7430000,16760000,6.4,78,59931,116,English,76,10
+4532,Burning Season,2004-06-25,Documentary|Mystery,1420000,1450000,7.0,80,1513,93,English,379,34
+586,Verdict of Empire,2013-07-28,Family|Adventure,32640000,0,6.6,,5491,122,English,373,2
+3974,Rebellion of Season,2004-06-13,Comedy|Action,,85570000,5.4,42,3712,89,English,229,13
+2194,Quiet Garden,2003-05-01,,11850000,28550000,7.6,,8838,109,English,266,9
+2119,The Neon Garden,2010-10-18,Crime|Thriller,9930000,,5.8,60,4545,100,English,336,26
+2493,Horizon of Frontier,2013-07-01,Drama|SciFi|Romance,9970000,18010000,4.0,30,1410,88,English,156,19
+2430,The Ghost Storm,2017-04-20,Comedy|Horror,36320000,"$203,260,000",6.9,,2858,90,English,205,6
+460,Lantern of Garden,2015-10-12,Drama,28900000,33120000,7.3,,,109,Hindi,49,16
+2681,The Silent Echo,2023-07-03,"Drama, Action",18380000,37240000,6.4,75,5261,103,English,526,3
+1922,Whisper of Compass,2021-08-14,Comedy,24930000,38910000,5.7,60,6877,112,Hindi,444,10
+3087,Kingdom of Promise,2009-04-13,  Adventure|Romance ,"$34,120,000",97760000,6.6,77,3064,112,English,99,19
+3391,Frontier of Highway,2015-04-03,"Comedy, Action",12990000,24990000,7.0,75,5432,112,English,505,7
+1115,Rebellion of Valley,07/10/2017,comedy,73160000,28020000,4.0,44,6099,96,Spanish,417,6
+4717,Garden of Ocean,2002-12-04,Drama/Horror,9240000,8260000,4.6,,5286,103,Spanish,93,11
+454,Wild Verdict,"Jan 04, 2005",Romance,11770000,15500000,6.8,,11557,132,English,215,17
+2459,Distant Shadow,2013-05-06,SciFi,135530000,518600000,7.7,82,9583,118,English,15,1
+36,The Rising Carnival,2013-03-03,  Family ,52530000,98550000,6.0,,22349,120,English,196,19
+3966,Hidden Horizon,2000-08-20,Crime,32900000,31730000,5.6,,2783,85,French,15,6
+336,River of Verdict,21/03/2008,Action|Comedy,11870000,25730000,7.1,69,6307,105,german ,242,35
+4448,The Ghost Crown,2009-04-17,Mystery,20370000,61920000,6.7,64,6046,144,English,589,5
+2037,Storm of Memory,2003-02-17,Thriller/Adventure/Animation,91000000,102450000,4.5,37,33651,95,english ,429,6
+4807,Neon Storm,2007-03-23,Drama|Adventure|Horror,14190000,27300000,7.1,78,2390,96,French,229,
+787,Crimson Bridge,2005-08-21,Thriller|Animation|Action,76270000,489630000,5.5,63,12985,119,English,429,3
+4730,Harbor of Station,2018-11-20,Action,54630000,212990000,4.8,35,45287,107,Korean,587,5
+3653,The Hidden Voyage,2007-09-11,Drama,18930000,52990000,6.0,58,2554,123,Hindi,54,2
+2219,The Burning Runner,2016-03-04,Thriller,12800000,33000000,7.0,,9407,119,English,49,32
+2945,The Last Promise,2002-10-07,Action,116090000,"$225,510,000",5.6,38,9799,104,English,60,2
+4877,The Secret Canyon,2024-12-21,Action|Mystery|Family,,69940000,,92,25067,92,Hindi,116,21
+803,Engine of River,2010-07-01,Family|Romance,115680000,124910000,6.2,80,18952,106,Hindi,135,1
+2768,The Pale Whisper,"Aug 07, 2006",Drama,23980000,22470000,8.5,81,7231,117,Korean,557,18
+1917,The Final Archive,2024-07-07,Crime|Drama,8790000,13300000,4.7,,878,82,Mandarin,2,37
+4270,Fortune of Echo,2014-11-20,Thriller,62030000,190590000,6.0,53,28037,103,English,125,18
+1416,The Lost Ocean,2002-10-12,"Action, Mystery",28650000,118450000,5.7,73,12722,101,English,252,26
+1982,Fortune of Letter,2014-06-17,Romance|Drama,34570000,0,4.7,47,9254,125,English,354,6
+1861,Hollow Kingdom,2015-04-22,Crime|Action,47870000,61250000,6.6,85,9847,120,English,95,1
+1839,Velvet Compass,"May 09, 2000",Family,129450000,433810000,7.3,83,9582,125,English,304,3
+2727,Signal of Harvest,2005-01-08,Drama|Action,18480000,22900000,6.9,67,2173,114,hi,520,5
+563,Velvet Letter,2019-06-02,Drama|Crime,20840000,79300000,7.4,76,2241,104,English,194,2
+3426,The Last Horizon,2024-08-21,Action|Thriller,,52540000,6.7,50,70070,0,en,286,5
+3139,Horizon of Mirror,2003-04-28,Romance,22880000,"$45,520,000",,77,5282,130,English,519,10
+1082,Valley of Carnival,2009-12-25,Action,52280000,318710000,5.2,64,4700,82,English,73,2
+1387,Kingdom of Harvest,2018-06-13,Adventure,58640000,175410000,6.0,63,8104,112,English,121,3
+1962,The Midnight Shadow,2022-12-05,Mystery|Action,25340000,114440000,5.4,50,8964,100,English,441,1
+3768,Orchard of Verdict,2024-06-18,Horror|Thriller|Drama,11380000,22060000,6.2,50,6723,115,English,518,20
+3057,Distant Meadow,2000-08-07,Comedy,8200000,,4.8,39,755,80,Japanese,300,19
+1321,Savage Kingdom,2011-11-13,Adventure|Action|Fantasy,79050000,745800000,6.9,60,10744,138,English,501,1
+2100,The Endless Ocean,"Mar 21, 2020",Mystery|Comedy,60490000,110240000,5.4,44,25936,96,English,197,4
+2783,Rising Echo,2014-03-26,Horror|Drama,10010000,0,6.3,,15549,135,English,539,3
+3658,The Last Ocean,2009-09-10,Action,,45740000,7.5,82,3559,113,English,507,13
+1758,The Bitter Highway,2013-06-10,Adventure,250030000,1012730000,5.7,54,157545,85,English,302,6
+1129,Ghost Carnival,"Jul 13, 2020",Action|Thriller,52820000,147500000,4.8,61,1426,105,Hindi,291,2
+4795,Hidden Engine,2019-10-11,Drama|Thriller,6610000,28540000,7.9,69,638,145,English,34,12
+2991,Forgotten Kingdom,2004-05-23,Sci-Fi|Comedy,134500000,489730000,6.7,72,8764,101,English,418,9
+667,Rebellion of Highway,2024-10-01,Sci-Fi,141830000,144980000,5.7,,11015,112,English,471,15
+1324,Hidden Highway,19/08/2013,Documentary|Thriller|Fantasy,2420000,4660000,7.7,83,2197,,English,411,10
+1009,Orchard of Horizon,2013-12-14,Horror,,42590000,6.3,62,2982,120,English,270,6
+2405,Iron Summit,2017-10-19,Comedy|Crime,26720000,29930000,5.4,70,4626,97,French,294,9
+2598, Orchard of Runner ,2013-11-06,Science Fiction|Thriller|Crime,67450000,,7.3,,6932,98,English,484,17
+1288,The Hidden Crown,2022-03-21,Comedy|Thriller,89500000,179580000,6.8,70,3975,110,Hindi,91,14
+1404,The Burning Voyage,2007-05-25,SciFi,45640000,92450000,5.5,55,8365,114,English,523,1
+3067,Harvest of Lantern,2016-12-22,Crime|Comedy|Horror,-17410000,106720000,6.6,,2195,84,en,180,20
+1468,Broken Garden,26/11/2015,Horror|Drama|Adventure,12840000,43140000,6.2,78,5434,101,english ,93,5
+237,The Savage Harvest,2017-08-12,Drama|Action|Romance,8830000,22470000,7.7,,12232,135,English,49,8
+3782,The Iron Crown,2020-04-26,Crime,"$35,690,000",100410000,,72,16028,82,,190,38
+363,Shadow of River,2001-07-16,Crime|Comedy,28680000,59760000,5.6,,7876,96,English,60,13
+1580,Rising Verdict,2001-09-27,Adventure,132950000,179910000,6.7,,43039,104,English,375,5
+3803,The Last Compass,2000-12-21,,13220000,23740000,5.3,50,17710,98,English,97,20
+1475,Shadow of Archive,2018-04-03,Action,89720000,,6.3,,2587,113,Mandarin,212,16
+1903,The Distant Carnival,2022-11-19,Horror|Drama,15300000,29630000,6.3,67,1508,106,English,272,2
+1778,Electric Letter,2019-03-16,Comedy|Drama|Fantasy,19890000,21160000,6.9,73,5601,124,English,49,17
+899,The Hollow Island,2019-10-14,Sci-Fi|Action|Mystery,48450000,124550000,5.8,48,26656,112,English,212,2
+663,Distant Lantern,2011-06-05,Adventure|Drama,31690000,,4.0,48,4789,111,English,200,31
+1698,The Forgotten Ocean,2004-04-01,Drama,11190000,16060000,,65,10919,102,Japanese,137,
+2805,Harbor of Bridge,07/10/2012,Adventure,22010000,100990000,8.2,99,5726,103,English,282,27
+1734,Restless Lantern,2020-11-27,Horror|Adventure,,10410000,5.8,61,2243,121,English,480,3
+4959,Canyon of Empire,2021-03-19,Comedy,,37490000,4.7,,14135,88,German,478,2
+4748,Mirror of Highway,2008-01-13,Drama,15590000,13920000,6.4,59,983,96,French,325,19
+516,The Endless Tower,2022-03-06,Action|Mystery,72420000,109920000,6.8,,25678,80,English,61,6
+253,The Broken Storm,2025-01-23,ADVENTURE,87030000,92120000,4.5,53,61960,95,English,504,2
+2691,Fallen Memory,2021-05-27,Sci-Fi|Action,36040000,-,6.8,,1855,103,German,15,9
+1258,Harvest of Lantern,2020-12-22,Comedy,122330000,604660000,6.6,72,21691,83,English,315,2
+4736,The Wild Kingdom,2016-08-07,Thriller|Action,199060000,562610000,5.3,,9370,103,Mandarin,592,4
+1710,Last Station,2001-03-13,Fantasy,86910000,151570000,6.8,,10709,106,english ,414,13
+573,Promise of Compass,2011-11-18,Sci-Fi|Comedy|Action,47650000,,6.2,60,9128,124,English,379,10
+1552,Memory of Shadow,2008-04-23,Action,20000000,34110000,6.0,55,1458,111,English,121,10
+546,Silent Runner,2015-04-19,Comedy|Animation,101190000,392220000,6.3,,19082,103,English,394,
+4077,Letter of Bridge,2022-11-21,Comedy|Horror|Action,,685550000,6.7,67,3758,106,English,149,3
+2455,Distant Ocean,2017-04-02,Horror; Romance; Comedy,10460000,36190000,5.8,61,17281,116,English,232,4
+4063,Neon Meadow,2017-09-26,Action,179950000,190380000,6.2,67,6430,89,English,576,1
+971,The Ghost Empire,2025-05-17,Comedy/Thriller/Family,105840000,359970000,6.3,56,14523,111,English,558,4
+3211,Forgotten Memory,2019-01-27,Action|Comedy|Sci-Fi,64810000,96110000,,,1802,104,English,79,9
+3789,Canyon of Voyage,2010-03-26,  Comedy|Romance ,"$10,020,000",49850000,8.0,88,2956,100,Hindi,158,7
+2749,Engine of Frontier,2014-01-19,Horror|Adventure,3250000,5560000,6.1,61,4178,104,English,581,17
+790,Lost Highway,2017-12-26,Romance|Horror,8070000,15870000,7.6,83,9846,,English,373,10
+4813,Last Lantern,2018-04-21,Drama|Action|Comedy,19790000,,6.1,68,5800,,Spanish,196,19
+4725,Memory of Meadow,2009-09-13,Action|Drama,58440000,267130000,8.0,,8764,101,Korean,299,19
+1451,THE IRON PROMISE,2011-07-05,  Romance ,24030000,48590000,6.7,79,17202,92,German,310,14
+4971,The Secret Lantern,2001-11-02,Comedy|Action,20430000,40240000,5.0,,5150,106,French,73,4
+2816,The Golden Promise,2011-02-14,SciFi|Action,37120000,78470000,6.8,,25997,86,Mandarin,192,18
+1448,Burning Promise,2003-03-19,Comedy,28990000,,7.1,,17267,89,Japanese,68,8
+2087,Fallen Season,2001-10-16,Thriller,16820000,47660000,7.5,82,15843,108,English,471,4
+2392,Quiet Carnival,2023-10-03,Family|Mystery,10630000,45400000,6.2,64,22637,93,Hindi,251,40
+1978,Lost Harvest,2012-09-06,Action|Drama,82580000,79890000,6.1,64,13325,126,Hindi,93,1
+2105,Carnival of Runner,"Jul 26, 2012",Action|Adventure,133060000,176090000,4.8,46,51481,119,French,388,3
+616,The Electric Memory,2023-10-10,Romance|Thriller,2800000,3990000,6.7,73,4182,106,English,282,33
+3511,Ocean of Verdict,2015-12-03,Horror|Thriller|Sci-Fi,21200000,98080000,7.4,89,5915,96,Hindi,78,1
+2919,Echo of Echo,2021-03-03,Adventure,151770000,167530000,5.0,36,13198,111,English,472,16
+4752,Storm of Meadow,2008-07-21,Comedy,50720000,150280000,6.4,60,12091,100,English,63,6
+2325,Rising Orchard,2009-08-03,Sci-Fi,157460000,152760000,6.7,58,10879,102,English,118,3
+4720,Archive of Echo,07/11/2002,Horror,12800000,43290000,5.5,64,20499,81,Japanese,60,14
+1568,The Forgotten Bridge,2001-01-10,Drama,4520000,8350000,,,2860,107,English,125,30
+2469,The Burning Tower,2002-07-14,Horror,26390000,132960000,6.2,,21497,100,Mandarin,139,1
+2746,The Midnight Garden,2001-03-05,Drama|Action,37390000,130220000,7.9,73,2212,113,English,528,19
+3809,Ghost Summit,2042-04-06,Drama|Sci-Fi|Comedy,14970000,23440000,7.0,69,1670,122,English,471,2
+223,The Broken Fortune,24/09/2018,Drama|Action|Adventure,25590000,57200000,5.8,56,8814,113,English,245,6
+2963,Crown of Valley,2000-02-03,Comedy|Action,-37680000,44840000,4.6,,,100,German,137,37
+183,Runner of Garden,2008-06-05,Adventure/Crime,111060000,,5.0,46,37874,114,Korean,191,17
+1373,Bitter Shadow,2009-04-10,Drama/Mystery/Action,15930000,"$26,140,000",5.8,57,3743,132,English,419,5
+2006,Bridge of Island,2014-07-26,Action,40100000,218670000,4.7,44,17842,120,,557,12
+3000,Shattered Memory,2020-08-16,Sci-Fi|Horror,56380000,105430000,6.3,48,4801,105,English,594,2
+44,Burning Echo,2001-02-07,Drama,5510000,6890000,6.4,,7138,104,English,191,21
+3473,The Fallen Runner,2004-11-11,Action|Fantasy,,152160000,6.3,60,8000,99,English,536,5
+4714,River of Canyon,2022-08-15,,17240000,11070000,5.2,54,17632,110,English,235,25
+1836,The Frozen Echo,2023-05-18,Comedy|Action,31780000,214830000,6.2,75,9365,123,English,112,4
+4305,Harvest of Bridge,28/10/2004,Action|Romance,9320000,32020000,7.0,,2010,124,English,584,36
+441,Summit of Garden,2009-04-09,Action|Thriller|Crime,23650000,52330000,6.6,74,4412,98,Hindi,20,14
+4438,The Savage Harbor,2021-07-04,Romance,13.1M,19450000,6.2,58,1465,128,English,559,15
+2085,The Electric Carnival,2006-11-21,Comedy|Crime|Thriller,"$12,320,000",20420000,7.2,65,13442,116,English,567,2
+4486,Silent Storm,2003-11-19,SCI-FI|COMEDY,56600000,133010000,6.3,46,11714,,ENGLISH,299,2
+3860,The Electric Echo,2014-06-26,SciFi|Action,150180000,362550000,6.7,71,14383,96,English,242,14
+1589,The Hidden Memory,12/09/2003,  Comedy|Sci-Fi ,21060000,23570000,4.9,,9149,112,English,80,30
+2512,The Ghost Valley,2013-12-21,SciFi|Thriller|Drama,32080000,51840000,6.0,,2310,112,English,260,27
+4797,The Forgotten Whisper,2016-01-20,thriller,78800000,317410000,6.5,66,7416,70,German,340,5
+402,The Restless Fortune,2008-03-27,Drama|Comedy,14710000,48000000,7.7,85,3242,98,English,211,39
+1959,The Golden Echo,2008-09-03,mystery|comedy,8020000,21370000,6.2,,1867,81,Spanish,259,15
+4783,Garden of Meadow,2021-05-09,ADVENTURE|ANIMATION|HORROR,,55940000,6.0,,4011,111,English,445,15
+3210,Endless Letter,2014-07-11,"Family, Drama, Thriller",20210000,"$34,320,000",6.2,64,19849,100,English,156,2
+498,Carnival of Carnival,02/03/2018,Adventure|Drama|Action,9170000,12370000,5.9,62,2542,168,English,414,26
+4497,The Silent River,2024-01-21,Family,55660000,210600000,7.2,76,19522,99,English,522,2
+1700,Crimson Crown,06/03/2018,Thriller,95440000,128670000,7.2,,2135,145,English,355,5
+1447, Frontier of Meadow ,2002-03-19,Action,93620000,0,6.5,63,24090,136,English,200,1
