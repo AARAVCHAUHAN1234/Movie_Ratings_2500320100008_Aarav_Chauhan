@@ -1,11 +1,14 @@
-"""Movie Ratings and Box-Office dashboard. Run from the project folder: streamlit run app/streamlit_app.py"""
+"""Movie Ratings and Box-Office dashboard. Run: streamlit run streamlit_app.py"""
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import streamlit as st
 
-CLEAN_DIR = Path(__file__).resolve().parents[1] / "data" / "clean"
+HERE = Path(__file__).resolve().parent
+# Works whether this file is in the repository root or in app/
+CLEAN_DIR = next((d / "data" / "clean" for d in (HERE, HERE.parent) if (d / "data" / "clean" / "movies.csv").exists()),
+                 None)
 BUDGET_LABELS = ["under 10M", "10M-25M", "25M-50M", "50M-100M", "100M-200M", "200M and above"]
 
 st.set_page_config(page_title="Movie Box-Office Dashboard", layout="wide")
@@ -25,6 +28,10 @@ def load_data():
     df["genre_list"] = df["genre"].str.split("|")
     return df
 
+
+if CLEAN_DIR is None:
+    st.error("data/clean/movies.csv not found. Add the data/clean folder to the repository.")
+    st.stop()
 
 df = load_data()
 st.title("Movie Ratings and Box-Office Analysis")
